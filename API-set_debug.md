@@ -3,7 +3,7 @@
 ```python
 import krisp;
 
-(void) open (handle, bool)
+(void) set_debug (handle, bool)
 ```
 
 ***handle***
