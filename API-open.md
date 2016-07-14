@@ -3,14 +3,14 @@
 ```python
 import krisp;
 
-(object) open (database, error)
+(object) open ([database [, error]])
 ```
 
-***database***
+***database*** (optional)
 > Specifies krisp database file path. If you give empty value,
 [libkrisp](https://github.com/Joungkyun/libkrisp) is executes by default value that set [libkrisp](https://github.com/Joungkyun/libkrisp) compile times.
 
-***error***
+***error*** (optional)
 > Set this variable, if occurs error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
