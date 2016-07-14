@@ -3,10 +3,10 @@
 ```python
 import krisp;
 
-(void) close (database)
+(void) close (handle)
 ```
 
-***database***
+***handle***
 > Return value of ***[[open|API-open]]*** method.
 
 ## DESCRIPTION
