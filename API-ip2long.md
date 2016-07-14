@@ -2,14 +2,14 @@
 ```python
 import krisp
 
-(string) long2ip (longaddr);
+(string) ip2long (ipv4);
 ```
 
-***longaddr***
-> 32 bit positive integer about IPv4 address
+***ipv4***
+> IPv4 address
 
 ## DESCRTIPTION
-returns dotted ip address about 32 bit positive integer.
+returns 32bit positive integer about given IPv4 address.
 
 ## EXAMPLE
 ```python
