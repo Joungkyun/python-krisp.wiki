@@ -31,3 +31,6 @@ if ( p == None ) :
 
 krisp.close (p)
 ```
+
+## SEE ALSO
+[[close|API-close]], [[search|API-search]]
