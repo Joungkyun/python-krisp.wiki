@@ -21,7 +21,7 @@ import krisp
 ## Searching APIs
 
  * [[open|API-open]]
- * [[set_debug||API-set_debug]]
+ * [[set_debug|API-set_debug]]
  * [[set_mtime_interval|API-set_mtime_interval]]
  * [[search|API-search]]
  * [[search_ex|API-search_ex]]
