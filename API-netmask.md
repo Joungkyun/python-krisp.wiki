@@ -26,3 +26,6 @@ print ('RANGE      : %s - %s => mask %s (/%d)' % (start, end, mask, prefix))
 print ('             network  : %s' % krisp.network (start, mask))
 print ('             broadcast: %s' % krisp.broadcast (start, mask))
 ```
+
+## SEE ALSO
+[[makw2prefix|API-mask2prefix]], [[prefix2mask|API-prefix2mask]], [[network|API-network]], [[broadcast|API-broadcast]]
