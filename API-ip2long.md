@@ -2,7 +2,7 @@
 ```python
 import krisp
 
-(string) ip2long (ipv4);
+(unsigned int) ip2long (ipv4);
 ```
 
 ***ipv4***
