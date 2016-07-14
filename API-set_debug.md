@@ -32,12 +32,12 @@ if ( p == None ) :
     sys.exit (1)
 
 err = [];
+# return member
+# { ip, start, end, netmask, network, broadcast, icode, iname , ccode, cname }
 r = krisp.search (p, "naver.com", err);
 if not r :
     print ("Error: %s" % err[0])
 
-# return member
-# { ip, start, end, netmask, network, broadcast, icode, iname , ccode, cname }
 print ('%s(%15s) [%15s - %-15s] %2s %s' % (krisp.ip2long (r.ip), r.ip, r.start, r.end, r.ccode, r.icode))
 
 del r
