@@ -19,3 +19,6 @@ import krisp;
 print ("krisp module version  : %s (%s)" % (krisp.mod_version (), krisp.__version__))
 print ("krisp module uversion : %s" % krisp.mod_uversion ())
 ```
+
+## SEE ALSO
+[[version|API-version]]
