@@ -3,20 +3,38 @@
 ```python
 import krisp;
 
-(void) search (handle, sec[, error])
+(object) search (handle, sec[, error])
 ```
 
 ***handle***
 > value of ***[[open|API-open]]*** method.
 
-***sec***
-> Peroid of database modified time check. If you set 0, [libkrisp](https://github.com/Joungkyun/libkrisp) don’t check changes of database.
+***host***
+> Searching host or IP address
+
+***error*** (optional)
+> Set this variable, if occures error on open method, allocates error messages on this variable.
 
 ## DESCRIPTION
 
-From ***[libkrisp](https://github.com/Joungkyun/libkrisp)*** 3.1.0, ***[libkrisp](https://github.com/Joungkyun/libkrisp)*** is periodically to detect database changes. If ***[libkrisp](https://github.com/Joungkyun/libkrisp)*** detects database changes, internally to close database and will open database again.
+Returns network information about given host that includes netowork informations, nation informations and isp informations.
 
-***[libkrisp](https://github.com/Joungkyun/libkrisp)*** checks change of database per 3600 seconds. This method is enabled to change check-peroid of database.
+Basically, this mehtod search at ***krisp*** table. If you want to search at other table, you can use ***[[search_ex|API-search_ex]]*** method.
+
+## RETURN VALUE
+
+This method returns follow attributes.
+
+ * ***ip*** - given ip address
+ * ***start*** - start ip address of range that include given ip
+ * ***end*** - end ip address of range that include given ip
+ * ***netmask*** - network mask of range that include given ip
+ * ***network*** - network address of range that include given ip
+ * ***broadcast*** - broadcast address of range that include given ip
+ * ***icode*** - ISP code of given ip address
+ * ***iname*** - ISP name of given ip address
+ * ***ccode*** - Country code (2 letters) of given ip address. For example, 'US', 'KO', and so on.
+ * ***cname*** - Country name of given ip address
 
 ## EXAMPLE
 
@@ -25,26 +43,32 @@ import krisp;
 
 err = [];
 p = krisp.open ('', err)
-krisp.set_mtime_interval (p, 3600);
 
 if ( p == None ) :
     print ("Error: %s" % err[0])
     sys.exit (1)
 
-err = [];
-# return member
-# { ip, start, end, netmask, network, broadcast, icode, iname , ccode, cname }
-r = krisp.search (p, "naver.com", err);
-if not r :
-    print ("Error: %s" % err[0])
+search_host = [ 'naver.com', 'daum.net', 'nexon.com' ]
 
-print ('%s(%15s) [%15s - %-15s] %2s %s' % (krisp.ip2long (r.ip), r.ip, r.start, r.end, r.ccode, r.icode))
+for host in search_host :
+    # init error message variable
+    print ('%-10s : ' % host, end=""),
 
-del r
-del err
+    err = []
+    r = krisp.search (p, host, err)
+    if not r :
+        print (err[0])
+        continue
+
+    # return member
+    # { ip, start, end, netmask, network, broadcast, icode, iname , ccode, cname }
+    print ('%s(%15s) [%15s - %-15s] %2s %s' % (krisp.ip2long (r.ip), r.ip, r.start, r.end, r.ccode, r.icode))
+
+    del r
+    del err
 
 krisp.close (p)
 ```
 
 ## SEE ALSO
-[[open|API-open]], [[set_debug|API-set_debug]]
+[[open|API-open]], [[set_debug|API-set_debug]], [[search_ex|API-search_ex]], [[close|API-close]]
