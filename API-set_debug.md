@@ -47,4 +47,4 @@ krisp.close (p)
 ```
 
 ## SEE ALSO
-[[close|API-close]], [[set_debug|API-set_debug]], [[set_mtime_interval|API-set_mtime_interval]]
+[[open|API-open]], [[set_mtime_interval|API-set_mtime_interval]]
