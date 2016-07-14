@@ -3,7 +3,7 @@
 ```python
 import krisp;
 
-(object) search (handle, sec[, error])
+(object) search (handle, host[, error])
 ```
 
 ***handle***
