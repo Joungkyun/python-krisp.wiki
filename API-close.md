@@ -29,4 +29,4 @@ krisp.close (p)
 ```
 
 ## SEE ALSO
-[[close|API-close]], [[search|API-search]]
+[[open|API-open]], [[search|API-search]]
