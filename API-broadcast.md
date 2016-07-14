@@ -28,4 +28,4 @@ print ('             broadcast: %s' % krisp.broadcast (start, mask))
 ```
 
 ## SEE ALSO
-[[makw2prefix|API-mask2prefix]], [[prefix2mask|API-prefix2mask]], [[netmask|API-netmask]], [[network|API-network]]
+[[mask2prefix|API-mask2prefix]], [[prefix2mask|API-prefix2mask]], [[netmask|API-netmask]], [[network|API-network]]
