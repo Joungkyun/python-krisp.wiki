@@ -17,9 +17,9 @@ import krisp;
 
 ## DESCRIPTION
 
-Returns network information about given host that includes netowork informations, nation informations and isp informations.
+Returns network information about given host that includes network information, country information and ISP information.
 
-Basically, this mehtod search at ***krisp*** table. If you want to search at other table, you can use ***[[search_ex|API-search_ex]]*** method.
+Basically, this method search at ***krisp*** table. If you want to search at other table, you can use ***[[search_ex|API-search_ex]]*** method.
 
 ## RETURN VALUE
 
